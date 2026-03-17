@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 280px;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #1a1a1a;
+  color: #e5e5e5;
+}
+
+.cf-popup {
+  padding: 16px;
+}
+
+.cf-popup-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.cf-popup-stats {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #999;
+  margin-bottom: 16px;
+}
+
+.cf-popup-dot {
+  color: #666;
+}
+
+.cf-popup-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.cf-popup-btn {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #333;
+  border-radius: 8px;
+  background: #2a2a2a;
+  color: #e5e5e5;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.cf-popup-btn:hover {
+  background: #333;
+}
+
+.cf-popup-btn-danger {
+  color: #f87171;
+  border-color: rgba(248, 113, 113, 0.2);
+}
+
+.cf-popup-btn-danger:hover {
+  background: rgba(248, 113, 113, 0.1);
+}
+
+.cf-popup-status {
+  margin-top: 8px;
+  font-size: 12px;
+  min-height: 18px;
+  transition: color 0.15s ease;
+}
+
+.cf-popup-status-success {
+  color: #22c55e;
+}
+
+.cf-popup-status-error {
+  color: #f87171;
+}

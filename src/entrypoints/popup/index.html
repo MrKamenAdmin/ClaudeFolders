@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <div class="cf-popup">
+    <h1 class="cf-popup-title">Claude Folders</h1>
+    <div class="cf-popup-stats">
+      <span id="cf-folder-count">0 folders</span>
+      <span class="cf-popup-dot">&middot;</span>
+      <span id="cf-chat-count">0 organized chats</span>
+    </div>
+    <div class="cf-popup-actions">
+      <button id="cf-export-btn" class="cf-popup-btn">Export Data</button>
+      <button id="cf-import-btn" class="cf-popup-btn">Import Data</button>
+      <button id="cf-reset-btn" class="cf-popup-btn cf-popup-btn-danger">Reset All</button>
+    </div>
+    <input type="file" id="cf-import-file" accept=".json" hidden>
+    <div id="cf-status" class="cf-popup-status"></div>
+  </div>
+  <script src="./main.ts" type="module"></script>
+</body>
+</html>
